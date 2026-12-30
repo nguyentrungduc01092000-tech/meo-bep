@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ bếp: quy đổi nhiệt độ, đơn vị và hạn giữ lạnh — Mẹo bếp 8888.id.vn</title>
+<meta name="description" content="Ba công cụ dùng ngay trong bếp: đổi độ F sang độ C, quy đổi cup thìa canh thìa cà phê sang ml, tính hạn giữ lạnh cho thịt cá, đồ ăn thừa và rau đã cắt.">
+<link rel="canonical" href="https://8888.id.vn/cong-cu-bep/">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="/">Mẹo Bếp<span class="brand-tag">8888.id.vn · sơ chế, bảo quản, dọn bếp</span></a>
+<nav>
+<a href="/">Trang chủ</a>
+<a href="/so-che-an-toan/">Sơ chế an toàn</a>
+<a href="/bao-quan-thuc-pham/">Bảo quản thực phẩm</a>
+<a href="/khu-mui-ve-sinh-bep/">Khử mùi &amp; vệ sinh bếp</a>
+<a href="/dung-cu-bep/">Dụng cụ bếp</a>
+<a href="/cong-cu-bep/">Công cụ bếp</a>
+<a href="/gioi-thieu/">Giới thiệu</a>
+<a href="/lien-he/">Liên hệ</a>
+</nav>
+</header>
+<main>
+<h1>Công cụ bếp: quy đổi và tính hạn giữ lạnh</h1>
+<p>Ba việc nhỏ hay làm chậm bữa nấu: công thức ghi độ F mà lò nhà mình ghi độ C, thìa canh thìa cà phê không biết bằng bao nhiêu ml, và hộp thịt mua hôm qua không nhớ còn giữ được mấy ngày. Ba công cụ dưới đây xử lý đúng ba việc đó, ngay trên trang này, không cần cài thêm gì.</p>
+
+<h2>1. Đổi nhiệt độ độ F và độ C</h2>
+<p>Các mốc an toàn thực phẩm trong bài viết của trang thường ghi độ F: tủ lạnh 40 độ F trở xuống, hâm lại đồ ăn thừa 165 độ F, nấu hải sản 145 độ F. Nhập một trong hai ô, ô còn lại tự đổi.</p>
+<div class="tool">
+<label for="temp-f">Độ F (°F)</label>
+<input id="temp-f" type="number" inputmode="decimal" value="165">
+<label for="temp-c">Độ C (°C)</label>
+<input id="temp-c" type="number" inputmode="decimal" value="73.9">
+<output id="temp-out">165°F = 73,9°C — mốc hâm lại đồ ăn thừa.</output>
+</div>
+<table><tr><th>Mốc trong bếp</th><th>Độ F</th><th>Độ C</th></tr>
+<tr><td>Tủ đông</td><td>0</td><td>-17,8</td></tr>
+<tr><td>Tủ lạnh, mức cao nhất</td><td>40</td><td>4,4</td></tr>
+<tr><td>Trời nóng, đồ dễ hỏng chỉ để ngoài 1 giờ</td><td>90</td><td>32,2</td></tr>
+<tr><td>Nấu hải sản có vỏ</td><td>145</td><td>62,8</td></tr>
+<tr><td>Món chứa trứng chín</td><td>160</td><td>71,1</td></tr>
+<tr><td>Hâm lại đồ ăn thừa</td><td>165</td><td>73,9</td></tr></table>
+
+<h2>2. Quy đổi cup, thìa canh, thìa cà phê sang ml</h2>
+<p>Công thức nước ngoài hay đong bằng cup và thìa. Chọn đơn vị, nhập số lượng, kết quả ra ml và lít. Lưu ý đây là quy đổi thể tích: 1 cup bột mì và 1 cup đường nặng khác nhau, nên công thức ghi gam thì cân gam vẫn chính xác hơn đong cup.</p>
+<div class="tool">
+<label for="vol-qty">Số lượng</label>
+<input id="vol-qty" type="number" inputmode="decimal" value="1" min="0" step="any">
+<label for="vol-unit">Đơn vị</label>
+<select id="vol-unit">
+<option value="236.588">cup (Mỹ)</option>
+<option value="14.787">thìa canh (tablespoon)</option>
+<option value="4.929">thìa cà phê (teaspoon)</option>
+<option value="29.574">fluid ounce (fl oz)</option>
+</select>
+<output id="vol-out">1 cup = 236,6 ml.</output>
+</div>
+<table><tr><th>Đơn vị</th><th>Bằng bao nhiêu ml</th><th>Ví dụ hay gặp</th></tr>
+<tr><td>1 thìa cà phê</td><td>4,9 ml</td><td>1 thìa cà phê muối ≈ 5 ml</td></tr>
+<tr><td>1 thìa canh</td><td>14,8 ml</td><td>3 thìa cà phê = 1 thìa canh</td></tr>
+<tr><td>1 cup</td><td>236,6 ml</td><td>16 thìa canh = 1 cup</td></tr>
+<tr><td>1 gallon</td><td>3.785 ml</td><td>Pha dung dịch vệ sinh: 1 thìa canh thuốc tẩy cho 1 gallon nước</td></tr></table>
+
+<h2>3. Tính hạn giữ lạnh: món này còn giữ được bao lâu</h2>
+<p>Chọn loại thực phẩm và thời điểm bạn cho vào tủ lạnh. Công cụ cộng khoảng giữ lạnh tham khảo vào thời điểm đó và cho biết khoảng ngày nên dùng hết. Mốc lấy từ các bài bảo quản của trang, ghi nguồn ở cuối trang này.</p>
+<div class="tool">
+<label for="keep-type">Loại thực phẩm</label>
+<select id="keep-type">
+<option value="1,2">Thịt xay, thịt gà, cá tươi sống</option>
+<option value="3,5">Thịt bò, heo nguyên khối sống</option>
+<option value="1,2">Hải sản có vỏ tươi</option>
+<option value="3,4">Đồ ăn thừa đã nấu chín</option>
+<option value="1,3">Rau đã cắt sẵn</option>
+<option value="7,10">Hành đã bóc, tỏi đã băm</option>
+<option value="7,7">Trứng đã luộc chín</option>
+</select>
+<label for="keep-start">Cho vào tủ lạnh lúc</label>
+<input id="keep-start" type="datetime-local">
+<output id="keep-out">Chọn thời điểm cho vào tủ để xem khoảng ngày nên dùng hết.</output>
+</div>
+<p>Ví dụ tính sẵn: thịt gà mua sáng thứ Hai cho vào tủ lúc 9 giờ thì nên nấu hết trong khoảng thứ Ba đến thứ Tư; nồi canh nấu tối thứ Hai cất tủ lạnh thì dùng hết trong khoảng thứ Năm đến thứ Sáu; rau đã cắt chiều thứ Sáu thì dùng hết trong khoảng thứ Bảy đến thứ Hai. Khoảng ngày là tham khảo theo nguồn, không phải hạn tuyệt đối: đồ mua về đã kém tươi thì giữ ngắn hơn, và khi nghi ngờ đã hỏng thì bỏ, không nếm thử để kiểm tra.</p>
+
+<h2>Bảng mốc giữ lạnh tổng hợp</h2>
+<p>Bảng dưới đây tóm tắt các mốc đã dẫn nguồn trong bài viết của trang, để tra nhanh một chỗ thay vì mở từng bài.</p>
+<table><tr><th>Thực phẩm</th><th>Giữ lạnh tham khảo</th><th>Bài chi tiết</th></tr>
+<tr><td>Thịt xay, thịt gà, cá tươi</td><td>1–2 ngày</td><td><a href="/cach-bao-quan-thit-ca-song-mua-ve/">Bảo quản thịt cá sống mua về</a></td></tr>
+<tr><td>Thịt nguyên khối</td><td>3–5 ngày</td><td><a href="/cach-bao-quan-thit-ca-song-mua-ve/">Bảo quản thịt cá sống mua về</a></td></tr>
+<tr><td>Hải sản có vỏ</td><td>Dùng trong 2 ngày</td><td><a href="/so-che-hai-san-co-vo-tom-muc-ngheu-so/">Sơ chế hải sản có vỏ</a></td></tr>
+<tr><td>Đồ ăn thừa đã nấu</td><td>3–4 ngày ngăn mát, 3–4 tháng tủ đông</td><td><a href="/thuc-an-thua-da-nau-chin-de-bao-lau-ham-lai-the-nao/">Đồ ăn thừa để bao lâu, hâm lại thế nào</a></td></tr>
+<tr><td>Rau đã cắt</td><td>1–3 ngày</td><td><a href="/bao-quan-rau-cu-trong-tu-lanh/">Bảo quản rau củ trong tủ lạnh</a></td></tr>
+<tr><td>Hành bóc, tỏi băm</td><td>7–10 ngày</td><td><a href="/bao-quan-hanh-toi-gung-tuoi-lau/">Bảo quản hành, tỏi, gừng</a></td></tr>
+<tr><td>Trứng nguyên vỏ</td><td>3–5 tuần, ngon nhất trong 3 tuần</td><td><a href="/kiem-tra-do-tuoi-cua-trung-va-bao-quan-trung/">Kiểm tra độ tươi của trứng</a></td></tr>
+<tr><td>Dầu ăn đã mở</td><td>3–5 tháng nơi mát, tối</td><td><a href="/gia-vi-kho-va-dau-an-de-o-dau-hong-khi-nao/">Gia vị khô và dầu ăn</a></td></tr></table>
+<p>Muốn kiểm tra cả tủ lạnh một lượt mỗi tuần, dùng <a href="/checklist-tu-lanh/">checklist kiểm tra tủ lạnh hàng tuần</a> in ra dán lên cửa tủ.</p>
+<h2>Nguồn của các mốc trên trang này</h2>
+<ol>
+<li><a href="https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely">Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ — "Are You Storing Food Safely?"</a> (truy cập 23/11/2026).</li>
+<li><a href="https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo127393/pdf/GOVPUB-A110-PURL-gpo127393.pdf">Bộ Nông nghiệp Hoa Kỳ, Cơ quan Kiểm tra An toàn Thực phẩm — "The Big Thaw"</a> (truy cập 23/11/2026).</li>
+</ol>
+<script>
+(function(){
+function fmt(n){return n.toLocaleString("vi-VN",{maximumFractionDigits:1});}
+var f=document.getElementById("temp-f"),c=document.getElementById("temp-c"),o=document.getElementById("temp-out");
+function fromF(){var v=parseFloat(f.value);if(isNaN(v))return;var r=(v-32)*5/9;c.value=r.toFixed(1);o.textContent=fmt(v)+"°F = "+fmt(r)+"°C.";}
+function fromC(){var v=parseFloat(c.value);if(isNaN(v))return;var r=v*9/5+32;f.value=r.toFixed(1);o.textContent=fmt(v)+"°C = "+fmt(r)+"°F.";}
+f.addEventListener("input",fromF);c.addEventListener("input",fromC);
+var q=document.getElementById("vol-qty"),u=document.getElementById("vol-unit"),vo=document.getElementById("vol-out");
+function vol(){var n=parseFloat(q.value);if(isNaN(n))return;var ml=n*parseFloat(u.value);
+vo.textContent=fmt(n)+" "+u.options[u.selectedIndex].text+" = "+fmt(ml)+" ml"+(ml>=1000?" ("+fmt(ml/1000)+" lít)":"")+".";}
+q.addEventListener("input",vol);u.addEventListener("change",vol);vol();
+var kt=document.getElementById("keep-type"),ks=document.getElementById("keep-start"),ko=document.getElementById("keep-out");
+function keep(){if(!ks.value)return;var parts=kt.value.split(",");var start=new Date(ks.value);
+function d(days){var x=new Date(start.getTime()+days*86400000);
+return x.toLocaleString("vi-VN",{weekday:"long",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});}
+ko.textContent="Nên dùng hết trong khoảng: "+d(parseInt(parts[0]))+" đến "+d(parseInt(parts[1]))+". Sau mốc sau, bỏ đi thay vì nếm thử.";}
+kt.addEventListener("change",keep);ks.addEventListener("input",keep);
+})();
+</script>
+</main>
+<footer>
+<a href="/gioi-thieu/">Giới thiệu</a>
+<a href="/lien-he/">Liên hệ</a>
+<a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>
+<a href="/tac-gia/">Tác giả</a>
+<p>Mẹo vặt nhà bếp &amp; nấu ăn gia đình — 8888.id.vn. Nội dung chỉ mang tính tham khảo cho việc nấu ăn gia đình.</p>
+</footer>
+</body>
+</html>
